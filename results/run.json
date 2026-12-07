@@ -1,0 +1,29 @@
+{
+  "rule_coverage": 0.918,
+  "weak_labels_used": 4956,
+  "learned_rule_accuracy": {
+    "service words": 0.99,
+    "wear words": 0.99,
+    "crash words": "not identifiable (prior 0.75)",
+    "colour code": 0.99,
+    "cosmetic words": 0.99,
+    "engine words": 0.87,
+    "gasket is engine": 0.534,
+    "cover is cosmetic": 0.64,
+    "plate is wear": 0.763,
+    "engine sections": 0.99,
+    "brake and drive sections": 0.99,
+    "body section": 0.99,
+    "service sections": 0.979
+  },
+  "review_queue": {
+    "threshold": 0.9919485427086331,
+    "auto_accepted_share": 0.87,
+    "auto_accepted_accuracy": 0.95,
+    "sent_to_review_share": 0.13,
+    "accuracy_if_all_auto": 0.91
+  },
+  "calibration_ece": 0.0802,
+  "gold_parts_reported": 300,
+  "training_parts": 5400
+}

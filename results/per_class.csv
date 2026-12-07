@@ -1,0 +1,6 @@
+type,precision,recall,f1
+service,1.0,0.889,0.941
+wear,0.876,0.907,0.891
+crash,0.852,0.885,0.868
+cosmetic,0.902,0.982,0.94
+engine,0.964,0.885,0.923

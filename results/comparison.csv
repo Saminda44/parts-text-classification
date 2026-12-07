@@ -1,0 +1,5 @@
+method,coverage,accuracy,macro_f1
+"Rules, majority vote",0.903,0.857,0.898
+"Rules, label model",0.93,0.883,0.915
+"Classifier, description only",1.0,0.903,0.902
+"Classifier, description + section",1.0,0.91,0.913

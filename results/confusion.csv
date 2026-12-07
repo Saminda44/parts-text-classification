@@ -1,0 +1,6 @@
+true,cosmetic,crash,engine,service,wear
+cosmetic,55,0,0,0,1
+crash,6,46,0,0,0
+engine,0,0,54,0,7
+service,0,0,2,40,3
+wear,0,8,0,0,78
